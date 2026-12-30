@@ -13,5 +13,9 @@ In this project, the degree of inhibition will be measured using the IC50 thresh
 
 Molecules will be input using the Simplified Molecular Input Line Entry System (SMILES), which represents a molecule as a string of characters.
 
+The underlying GNN uses scaffold splitting, which partitions the dataset into training, validation, and test based on their central structure using the Bemis-Murcko method. 
+
+A Bemis-Murcko scaffold consists of 3 main components: ring systems, linkers connecting rings, and framework atoms form the two. It identifies the rings and their connecting linkers, then removes all extraneous side chain atoms that aren't framework atoms to produce the scaffold.
+
 Sources: 
 BCH3052, University of Monash
